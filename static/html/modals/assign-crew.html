@@ -1,0 +1,30 @@
+<!-- ЭФ-06: Назначение экипажа -->
+<div class="modal fade" id="modal-assign-crew" tabindex="-1" aria-labelledby="assign-crew-title">
+  <div class="modal-dialog modal-lg">
+    <form class="modal-content" id="assign-crew-form">
+      <div class="modal-header">
+        <h5 class="modal-title" id="assign-crew-title">Назначить экипаж</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="ac-flight-id">
+        <div id="ac-req-info" class="alert alert-info py-2 small"></div>
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <h6 class="small fw-bold">Доступные пилоты (с допуском)</h6>
+            <div id="ac-pilots" class="list-group"></div>
+          </div>
+          <div class="col-sm-6">
+            <h6 class="small fw-bold">Доступные бортпроводники</h6>
+            <div id="ac-attendants" class="list-group"></div>
+          </div>
+        </div>
+        <div id="ac-error" class="alert alert-danger py-2 small mt-2 d-none" role="alert"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" class="btn btn-primary">Сохранить состав</button>
+      </div>
+    </form>
+  </div>
+</div>

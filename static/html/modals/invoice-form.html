@@ -1,0 +1,73 @@
+<!-- Форма регистрации входящего счёта -->
+<div class="modal fade" id="modal-invoice-form" tabindex="-1" aria-labelledby="invf-title">
+  <div class="modal-dialog modal-xl">
+    <form class="modal-content" id="invoice-form">
+      <div class="modal-header">
+        <h5 class="modal-title" id="invf-title">Зарегистрировать входящий счёт</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-2 mb-3">
+          <div class="col-md-3">
+            <label for="invf-number" class="form-label small mb-1">Номер счёта</label>
+            <input type="text" id="invf-number" maxlength="50" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-md-2">
+            <label for="invf-date" class="form-label small mb-1">Дата выставления</label>
+            <input type="date" id="invf-date" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-md-3">
+            <label for="invf-contract" class="form-label small mb-1">Договор</label>
+            <select id="invf-contract" class="form-select form-select-sm" required></select>
+          </div>
+          <div class="col-md-2">
+            <label for="invf-pstart" class="form-label small mb-1">Период с</label>
+            <input type="date" id="invf-pstart" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-md-2">
+            <label for="invf-pend" class="form-label small mb-1">Период по</label>
+            <input type="date" id="invf-pend" class="form-control form-control-sm" required>
+          </div>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+          <h6 class="mb-0 small fw-bold">Позиции из полученного счёта исполнителя</h6>
+          <button type="button" id="btn-invf-add-service" class="btn btn-outline-primary btn-sm">+ Добавить позицию</button>
+        </div>
+
+        <div class="table-responsive mb-2">
+          <table class="table table-sm align-middle mb-0">
+            <thead class="table-light">
+              <tr>
+                <th style="width: 38%;">Услуга</th>
+                <th style="width: 12%;">Ед.</th>
+                <th style="width: 15%;">Кол-во</th>
+                <th style="width: 16%;">Цена (₽)</th>
+                <th class="text-end" style="width: 13%;">Сумма</th>
+                <th style="width: 6%;"></th>
+              </tr>
+            </thead>
+            <tbody id="invf-items-tbody"></tbody>
+            <tfoot>
+              <tr class="fw-bold table-light">
+                <td colspan="4" class="text-end">Итого по счёту:</td>
+                <td class="text-end" id="invf-total">0,00 ₽</td>
+                <td></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="mb-2">
+          <label for="invf-notes" class="form-label small mb-1">Примечание</label>
+          <input type="text" id="invf-notes" maxlength="500" class="form-control form-control-sm">
+        </div>
+        <div id="invf-error" class="alert alert-danger py-2 small d-none"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" class="btn btn-primary">Сохранить счёт и выполнить сверку</button>
+      </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,25 @@
+<!-- ЭФ-02: Расписание рейсов -->
+<section id="page-flights" class="app-page d-none">
+  <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-3">
+    <h4 class="mb-0">Расписание рейсов</h4>
+    <button id="btn-open-create-flight" class="btn btn-primary d-none">+ Создать рейс</button>
+  </div>
+
+  <input type="search" id="filter-flight-q" class="form-control form-control-sm mb-3" style="max-width: 440px" placeholder="Поиск по номеру рейса или аэропорту" aria-label="Поиск по номеру рейса или аэропорту">
+  <div class="card table-responsive">
+    <table class="table table-hover mb-0">
+      <thead class="table-light">
+        <tr>
+          <th>Рейс</th>
+          <th>Маршрут</th>
+          <th>Вылет (МСК)</th>
+          <th>Прилет (МСК)</th>
+          <th>Тип ВС / Борт</th>
+          <th>Подготовка</th>
+          <th>Статус</th>
+        </tr>
+      </thead>
+      <tbody id="flights-tbody"></tbody>
+    </table>
+  </div>
+</section>

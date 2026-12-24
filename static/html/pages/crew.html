@@ -1,0 +1,20 @@
+<!-- ЭФ-09: Сотрудники экипажа (справочник, только просмотр) -->
+<section id="page-crew" class="app-page d-none">
+  <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-3">
+    <h4 class="mb-0">Сотрудники экипажа</h4>
+    <span class="badge bg-info text-dark">Справочник (просмотр)</span>
+  </div>
+  <input type="search" id="filter-crew-q" class="form-control form-control-sm mb-3" style="max-width: 440px" placeholder="Поиск по ФИО" aria-label="Поиск по ФИО">
+  <div class="card table-responsive">
+    <table class="table table-hover mb-0">
+      <thead class="table-light">
+        <tr>
+          <th>ФИО</th>
+          <th>Должность</th>
+          <th>Допуски к типам ВС</th>
+        </tr>
+      </thead>
+      <tbody id="crew-tbody"></tbody>
+    </table>
+  </div>
+</section>

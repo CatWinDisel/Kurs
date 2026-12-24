@@ -1,0 +1,26 @@
+# Python / окружение
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Офлайн-пакеты
+wheels/
+
+# Служебные скрипты локального развёртывания и миграции
+*.cmd
+setup_laptop.py
+update_db.py
+README.txt
+sql/upgrade/
+sql/apply.sql
+sql/replication/README.txt
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

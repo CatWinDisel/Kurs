@@ -1,0 +1,35 @@
+<!-- Единая страница финансовой отчётности -->
+<section id="page-reports" class="app-page d-none">
+  <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-3">
+    <h4 class="mb-0">Финансовая отчётность</h4>
+  </div>
+
+  <form id="report-form" class="card p-3 mb-3">
+    <div class="row g-2 align-items-end">
+      <div class="col-md-4">
+        <label for="rep-type" class="form-label small mb-1">Вид отчёта</label>
+        <select id="rep-type" class="form-select form-select-sm">
+          <option value="ground">1. Расходы на наземное обслуживание рейсов</option>
+          <option value="contractors">2. Расходы по исполнителям</option>
+          <option value="invoices">3. Расхождения по счетам</option>
+        </select>
+      </div>
+      <div class="col-md-2">
+        <label for="rep-from" class="form-label small mb-1">Период с</label>
+        <input type="date" id="rep-from" class="form-control form-control-sm" required>
+      </div>
+      <div class="col-md-2">
+        <label for="rep-to" class="form-label small mb-1">Период по</label>
+        <input type="date" id="rep-to" class="form-control form-control-sm" required>
+      </div>
+      <div class="col-auto">
+        <button type="submit" class="btn btn-primary btn-sm">Сформировать</button>
+      </div>
+    </div>
+    <div id="rep-error" class="alert alert-danger py-2 small mt-2 mb-0 d-none"></div>
+  </form>
+
+  <div id="rep-table-wrap" class="card table-responsive">
+    <div class="p-4 text-center text-muted small">Выберите параметры и нажмите «Сформировать»</div>
+  </div>
+</section>

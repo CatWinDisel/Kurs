@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АИС Авиакомпании</title>
+  <link href="/static/vendor/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div id="app-error" role="alert" class="alert alert-danger position-fixed bottom-0 start-50 translate-middle-x shadow d-none" style="z-index: 1090"></div>
+
+<div data-include="/static/html/login.html"></div>
+
+<!-- Основной каркас приложения -->
+<div id="app-shell" class="d-none">
+  <div data-include="/static/html/navbar.html"></div>
+
+  <div id="success-message" role="status" class="alert alert-success position-fixed bottom-0 start-50 translate-middle-x shadow pe-none d-none" style="z-index: 1090"></div>
+
+  <main class="container-fluid px-2 px-md-4 py-4">
+    <div data-include="/static/html/pages/flights.html"></div>
+    <div data-include="/static/html/pages/fleet.html"></div>
+    <div data-include="/static/html/pages/crew.html"></div>
+    <div data-include="/static/html/pages/tech-control.html"></div>
+    <div data-include="/static/html/pages/orders.html"></div>
+    <div data-include="/static/html/pages/contracts.html"></div>
+    <div data-include="/static/html/pages/invoices.html"></div>
+    <div data-include="/static/html/pages/reports.html"></div>
+  </main>
+</div>
+
+<!-- Модальные окна -->
+<div data-include="/static/html/modals/flight-form.html"></div>
+<div data-include="/static/html/modals/flight-card.html"></div>
+<div data-include="/static/html/modals/assign-aircraft.html"></div>
+<div data-include="/static/html/modals/assign-crew.html"></div>
+<div data-include="/static/html/modals/malf-form.html"></div>
+<div data-include="/static/html/modals/malf-resolve.html"></div>
+<div data-include="/static/html/modals/preflight-check.html"></div>
+<div data-include="/static/html/modals/order-create.html"></div>
+<div data-include="/static/html/modals/order-card.html"></div>
+<div data-include="/static/html/modals/contract-card.html"></div>
+<div data-include="/static/html/modals/invoice-form.html"></div>
+<div data-include="/static/html/modals/invoice-card.html"></div>
+
+<script src="/static/vendor/bootstrap.bundle.min.js"></script>
+<script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

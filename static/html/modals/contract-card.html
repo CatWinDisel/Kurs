@@ -1,0 +1,92 @@
+<!-- Модальные окна для исполнителей, договоров и карточки договора -->
+<div class="modal fade" id="modal-contractor-form" tabindex="-1">
+  <div class="modal-dialog">
+    <form class="modal-content" id="contractor-form">
+      <div class="modal-header">
+        <h5 class="modal-title" id="ctf-title">Добавить исполнителя</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="ctf-id">
+        <div class="mb-2">
+          <label for="ctf-name" class="form-label small">Наименование организации</label>
+          <input type="text" id="ctf-name" maxlength="200" class="form-control" required>
+        </div>
+        <div class="mb-2">
+          <label for="ctf-inn" class="form-label small">ИНН (10 цифр)</label>
+          <input type="text" id="ctf-inn" inputmode="numeric" pattern="[0-9]{10}" title="Введите 10 цифр" class="form-control" required>
+        </div>
+        <div class="mb-2">
+          <label for="ctf-contact" class="form-label small">Контакты и адрес</label>
+          <input type="text" id="ctf-contact" maxlength="300" class="form-control">
+        </div>
+        <div id="ctf-error" class="alert alert-danger py-2 small d-none"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" class="btn btn-primary">Сохранить</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal fade" id="modal-contract-form" tabindex="-1">
+  <div class="modal-dialog">
+    <form class="modal-content" id="contract-form">
+      <div class="modal-header">
+        <h5 class="modal-title" id="cnf-title">Новый договор</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="cnf-id">
+        <div class="mb-2">
+          <label for="cnf-number" class="form-label small">Номер договора</label>
+          <input type="text" id="cnf-number" maxlength="50" class="form-control" required placeholder="Например, ДОГ-LED-НО-2027">
+        </div>
+        <div class="mb-2">
+          <label for="cnf-contractor" class="form-label small">Исполнитель</label>
+          <select id="cnf-contractor" class="form-select" required></select>
+        </div>
+        <div class="mb-2">
+          <label for="cnf-airport" class="form-label small">Аэропорт</label>
+          <select id="cnf-airport" class="form-select" required></select>
+        </div>
+        <div class="row g-2 mb-2">
+          <div class="col-6">
+            <label for="cnf-start" class="form-label small">Начало действия</label>
+            <input type="date" id="cnf-start" class="form-control" required>
+          </div>
+          <div class="col-6">
+            <label for="cnf-end" class="form-label small">Окончание действия</label>
+            <input type="date" id="cnf-end" class="form-control" required>
+          </div>
+        </div>
+        <div class="mb-2">
+          <label for="cnf-notes" class="form-label small">Условия и примечания</label>
+          <textarea id="cnf-notes" maxlength="500" class="form-control" rows="2"></textarea>
+        </div>
+        <div id="cnf-error" class="alert alert-danger py-2 small d-none"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" class="btn btn-primary">Сохранить</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal fade" id="modal-contract-card" tabindex="-1">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="cc-title">Карточка договора</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="cc-body"></div>
+      <div class="modal-footer justify-content-between">
+        <div class="d-flex flex-wrap gap-2" id="cc-actions"></div>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>

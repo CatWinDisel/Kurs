@@ -1,0 +1,54 @@
+<!-- ЭФ-04: Модальное окно создания / редактирования рейса -->
+<div class="modal fade" id="modal-flight-form" tabindex="-1" aria-labelledby="ff-title">
+  <div class="modal-dialog">
+    <form class="modal-content" id="flight-form">
+      <div class="modal-header">
+        <h5 class="modal-title" id="ff-title">Создать рейс</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="ff-id">
+
+        <div class="mb-2">
+          <label for="ff-number" class="form-label small">Номер рейса</label>
+          <input type="text" id="ff-number" maxlength="20" class="form-control" required placeholder="Например, SU-5012">
+        </div>
+        <div class="row g-2 mb-2">
+          <div class="col-sm-6">
+            <label for="ff-dep" class="form-label small">Аэропорт вылета</label>
+            <select id="ff-dep" class="form-select" required></select>
+          </div>
+          <div class="col-sm-6">
+            <label for="ff-arr" class="form-label small">Аэропорт прилета</label>
+            <select id="ff-arr" class="form-select" required></select>
+          </div>
+        </div>
+        <div class="mb-2">
+          <label for="ff-type" class="form-label small">Тип воздушного судна</label>
+          <select id="ff-type" class="form-select" required></select>
+        </div>
+        <div class="row g-2 mb-2">
+          <div class="col-sm-6">
+            <label for="ff-dep-time" class="form-label small">Плановый вылет (МСК)</label>
+            <input type="datetime-local" id="ff-dep-time" class="form-control" required>
+          </div>
+          <div class="col-sm-6">
+            <label for="ff-arr-time" class="form-label small">Плановый прилет (МСК)</label>
+            <input type="datetime-local" id="ff-arr-time" class="form-control" required>
+          </div>
+        </div>
+
+        <div id="ff-reason-group" class="mb-2 d-none">
+          <label for="ff-reason" class="form-label small">Причина изменения расписания</label>
+          <input type="text" id="ff-reason" maxlength="255" class="form-control" placeholder="Например, метеоусловия">
+        </div>
+
+        <div id="ff-error" class="alert alert-danger py-2 small d-none" role="alert"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" class="btn btn-primary">Сохранить</button>
+      </div>
+    </form>
+  </div>
+</div>

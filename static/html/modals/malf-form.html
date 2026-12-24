@@ -1,0 +1,33 @@
+<!-- ЭФ-12: Регистрация неисправности -->
+<div class="modal fade" id="modal-malf-form" tabindex="-1" aria-labelledby="malf-form-title">
+  <div class="modal-dialog">
+    <form class="modal-content" id="malf-form">
+      <div class="modal-header">
+        <h5 class="modal-title" id="malf-form-title">Зарегистрировать неисправность</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-2">
+          <label for="mlf-aircraft" class="form-label small">Воздушное судно</label>
+          <select id="mlf-aircraft" class="form-select" required></select>
+        </div>
+        <div class="mb-2">
+          <label for="mlf-severity" class="form-label small">Критичность</label>
+          <select id="mlf-severity" class="form-select">
+            <option>Критическая</option>
+            <option>Некритическая</option>
+          </select>
+        </div>
+        <div class="mb-2">
+          <label for="mlf-desc" class="form-label small">Описание неисправности</label>
+          <textarea id="mlf-desc" maxlength="500" class="form-control" rows="3" required placeholder="Укажите узел и характер неисправности"></textarea>
+        </div>
+        <div id="mlf-error" class="alert alert-danger py-2 small d-none" role="alert"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" class="btn btn-danger">Зарегистрировать</button>
+      </div>
+    </form>
+  </div>
+</div>

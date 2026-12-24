@@ -1,0 +1,26 @@
+<!-- Реестр заявок на наземное обслуживание -->
+<section id="page-orders" class="app-page d-none">
+  <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-3">
+    <div>
+      <h4 class="mb-0">Заявки на наземное обслуживание</h4>
+      <div class="small text-muted">Новые заявки оформляются из карточки рейса</div>
+    </div>
+  </div>
+
+  <input type="search" id="filter-order-q" class="form-control form-control-sm mb-3" style="max-width: 440px" placeholder="Поиск по заявке, рейсу, борту или исполнителю" aria-label="Поиск по заявке, рейсу, борту или исполнителю">
+  <div class="card table-responsive">
+    <table class="table table-hover mb-0">
+      <thead class="table-light">
+        <tr>
+          <th>№ заявки</th>
+          <th>Рейс / Борт</th>
+          <th>Исполнитель</th>
+          <th>Дата (план / факт)</th>
+          <th class="text-end">Сумма (план / факт)</th>
+          <th>Статус</th>
+        </tr>
+      </thead>
+      <tbody id="orders-tbody"></tbody>
+    </table>
+  </div>
+</section>

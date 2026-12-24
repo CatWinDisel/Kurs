@@ -1,0 +1,21 @@
+<!-- ЭФ-05: Назначение воздушного судна -->
+<div class="modal fade" id="modal-assign-aircraft" tabindex="-1" aria-labelledby="assign-aircraft-title">
+  <div class="modal-dialog">
+    <form class="modal-content" id="assign-aircraft-form">
+      <div class="modal-header">
+        <h5 class="modal-title" id="assign-aircraft-title">Назначить воздушное судно</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="aa-flight-id">
+        <div class="small text-muted mb-2">Показаны готовые самолёты нужного типа без пересечений с ТО. Между рейсами нужен перерыв не менее часа.</div>
+        <div id="aa-list" class="list-group"></div>
+        <div id="aa-error" class="alert alert-danger py-2 small mt-2 d-none" role="alert"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" class="btn btn-primary" id="aa-submit">Подтвердить</button>
+      </div>
+    </form>
+  </div>
+</div>

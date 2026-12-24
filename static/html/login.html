@@ -1,0 +1,18 @@
+<!-- ЭФ-01: Экран авторизации -->
+<div id="login-screen" class="d-flex align-items-center justify-content-center min-vh-100 p-3">
+  <div class="card w-100 p-4 shadow-sm" style="max-width: 420px;">
+    <h4 class="text-center text-primary mb-3">АИС Авиакомпании</h4>
+    <form id="login-form">
+      <div class="mb-3">
+        <label for="login-input" class="form-label">Логин</label>
+        <input type="text" id="login-input" maxlength="50" class="form-control" required autocomplete="username" placeholder="dispatcher / tech_led / ground / accountant">
+      </div>
+      <div class="mb-3">
+        <label for="password-input" class="form-label">Пароль</label>
+        <input type="password" id="password-input" maxlength="255" class="form-control" required autocomplete="current-password">
+      </div>
+      <div id="login-error" class="alert alert-danger py-2 small d-none" role="alert"></div>
+      <button type="submit" class="btn btn-primary w-100">Войти</button>
+    </form>
+  </div>
+</div>

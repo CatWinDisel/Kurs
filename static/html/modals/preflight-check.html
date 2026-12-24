@@ -1,0 +1,77 @@
+<!-- Анкета предполётного осмотра воздушного судна -->
+<div class="modal fade" id="modal-preflight-check" tabindex="-1" aria-labelledby="pf-title">
+  <div class="modal-dialog modal-lg">
+    <form class="modal-content" id="preflight-check-form" novalidate>
+      <div class="modal-header">
+        <h5 class="modal-title" id="pf-title">Предполётный осмотр</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div id="pf-info" class="p-2 bg-light rounded small mb-3"></div>
+        <div id="pf-legacy-note" class="alert alert-info py-2 small d-none">
+          Историческая запись осмотра из предыдущей версии: детализация по отдельным пунктам отсутствует.
+        </div>
+        <div class="table-responsive mb-3">
+          <table class="table table-bordered align-middle mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Объект проверки</th>
+                <th class="text-center" style="width: 140px;">Исправен</th>
+                <th class="text-center" style="width: 140px;">Неисправен</th>
+              </tr>
+            </thead>
+            <tbody id="pf-items-tbody">
+              <tr>
+                <td>Фюзеляж</td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="fuselage_ok" value="1" aria-label="Фюзеляж — Исправен"></td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="fuselage_ok" value="0" aria-label="Фюзеляж — Неисправен"></td>
+              </tr>
+              <tr>
+                <td>Крылья и оперение</td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="wings_ok" value="1" aria-label="Крылья и оперение — Исправен"></td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="wings_ok" value="0" aria-label="Крылья и оперение — Неисправен"></td>
+              </tr>
+              <tr>
+                <td>Шасси</td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="landing_gear_ok" value="1" aria-label="Шасси — Исправен"></td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="landing_gear_ok" value="0" aria-label="Шасси — Неисправен"></td>
+              </tr>
+              <tr>
+                <td>Двигатели</td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="engines_ok" value="1" aria-label="Двигатели — Исправен"></td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="engines_ok" value="0" aria-label="Двигатели — Неисправен"></td>
+              </tr>
+              <tr>
+                <td>Гидравлическая система</td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="hydraulics_ok" value="1" aria-label="Гидравлическая система — Исправен"></td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="hydraulics_ok" value="0" aria-label="Гидравлическая система — Неисправен"></td>
+              </tr>
+              <tr>
+                <td>Светотехническое оборудование</td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="lighting_ok" value="1" aria-label="Светотехническое оборудование — Исправен"></td>
+                <td class="text-center"><input class="form-check-input" type="radio" name="lighting_ok" value="0" aria-label="Светотехническое оборудование — Неисправен"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div id="pf-severity-group" class="mb-2 d-none">
+          <label for="pf-severity" class="form-label small">Критичность неисправности</label>
+          <select id="pf-severity" class="form-select">
+            <option value="">Выберите критичность</option>
+            <option value="Некритическая">Некритическая</option>
+            <option value="Критическая">Критическая</option>
+          </select>
+        </div>
+        <div class="mb-2">
+          <label for="pf-comment" id="pf-comment-label" class="form-label small">Комментарий</label>
+          <textarea id="pf-comment" maxlength="500" class="form-control" rows="2" placeholder="Обязателен при наличии неисправных пунктов"></textarea>
+        </div>
+        <div id="pf-error" class="alert alert-danger py-2 small d-none" role="alert"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="pf-cancel" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" class="btn btn-primary" id="pf-submit">Зарегистрировать осмотр</button>
+      </div>
+    </form>
+  </div>
+</div>

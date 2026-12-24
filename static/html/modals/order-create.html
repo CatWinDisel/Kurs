@@ -1,0 +1,52 @@
+<div class="modal fade" id="modal-order-create" tabindex="-1" aria-labelledby="oc-title">
+  <div class="modal-dialog modal-xl modal-dialog-scrollable modal-fullscreen-lg-down">
+    <form class="modal-content" id="order-create-form">
+      <div class="modal-header">
+        <h5 class="modal-title" id="oc-title">Оформить заявку на наземное обслуживание</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div id="oc-basis-info" class="alert alert-light border py-2 small mb-3"></div>
+        <div class="row g-2 mb-3">
+          <div class="col-md-4">
+            <label for="oc-planned-date" class="form-label small mb-1">Плановая дата обслуживания</label>
+            <input type="date" id="oc-planned-date" class="form-control form-control-sm" required>
+          </div>
+          <div class="col align-self-end small text-muted pb-1">
+            По каждому договору будет оформлена отдельная заявка.
+          </div>
+        </div>
+
+        <div id="oc-no-tariffs" class="alert alert-warning py-2 small d-none">
+          На выбранную дату в этом аэропорту нет действующих договоров и услуг.
+        </div>
+
+        <div class="table-responsive mb-2">
+          <table class="table table-sm small align-middle mb-0">
+            <thead class="table-light">
+              <tr>
+                <th>Услуга</th>
+                <th style="width: 31%;">Исполнитель</th>
+                <th class="text-end">Тариф</th>
+                <th style="width: 7rem;">Количество</th>
+                <th class="text-end">Сумма</th>
+              </tr>
+            </thead>
+            <tbody id="oc-items-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="mb-2">
+          <label for="oc-notes" class="form-label small mb-1">Примечание ко всем заявкам (необязательно)</label>
+          <input type="text" id="oc-notes" maxlength="500" class="form-control form-control-sm">
+        </div>
+        <div id="oc-error" class="alert alert-danger py-2 small d-none" role="alert"></div>
+      </div>
+      <div class="modal-footer">
+        <div id="oc-total-preview" class="me-auto small fw-bold" aria-live="polite"></div>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" id="oc-submit" class="btn btn-primary">Оформить</button>
+      </div>
+    </form>
+  </div>
+</div>

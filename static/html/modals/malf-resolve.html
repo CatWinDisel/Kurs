@@ -1,0 +1,34 @@
+<!-- Подтверждение устранения неисправности / просмотр сведений о ремонте -->
+<div class="modal fade" id="modal-malf-resolve" tabindex="-1" aria-labelledby="mr-title">
+  <div class="modal-dialog">
+    <form class="modal-content" id="malf-resolve-form">
+      <div class="modal-header">
+        <h5 class="modal-title" id="mr-title">Подтвердить устранение неисправности</h5>
+        <button type="button" class="btn-close" aria-label="Закрыть" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div id="mr-info" class="p-2 bg-light rounded small mb-3"></div>
+        <div id="mr-legacy-note" class="alert alert-info py-2 small d-none">
+          Историческая запись об устранении неисправности: сведения о выполненных работах и документе не указаны.
+        </div>
+        <div class="mb-2">
+          <label for="mr-resolved-at" class="form-label small">Дата и время устранения (МСК)</label>
+          <input type="datetime-local" id="mr-resolved-at" class="form-control" required>
+        </div>
+        <div class="mb-2">
+          <label for="mr-desc" class="form-label small">Описание выполненных работ</label>
+          <textarea id="mr-desc" maxlength="500" class="form-control" rows="3" required placeholder="Укажите содержание выполненного ремонта"></textarea>
+        </div>
+        <div class="mb-2">
+          <label for="mr-doc" class="form-label small">Номер подтверждающего документа</label>
+          <input type="text" id="mr-doc" maxlength="50" class="form-control" required placeholder="Например, АКТ-РЕМ-2026-14">
+        </div>
+        <div id="mr-error" class="alert alert-danger py-2 small d-none" role="alert"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="mr-cancel" data-bs-dismiss="modal">Отмена</button>
+        <button type="submit" class="btn btn-success" id="mr-submit">Подтвердить устранение</button>
+      </div>
+    </form>
+  </div>
+</div>
